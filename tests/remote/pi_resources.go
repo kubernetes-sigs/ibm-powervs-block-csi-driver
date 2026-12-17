@@ -182,7 +182,7 @@ func (r *Remote) createInstance(image, network string) (string, string, error) {
 	storageType := "tier1"
 	storagePoolAffinity := false
 
-	nets := []*models.PVMInstanceAddNetwork{{NetworkID: &network}}
+	nets := []*models.PVMInstanceAddNetwork{{NetworkID: network}}
 	req := &models.PVMInstanceCreate{
 		ImageID:             &image,
 		KeyPairName:         name,
