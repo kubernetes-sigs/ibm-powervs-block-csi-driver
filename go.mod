@@ -4,7 +4,7 @@ go 1.26.0
 
 require (
 	github.com/IBM-Cloud/power-go-client v1.17.0
-	github.com/IBM/go-sdk-core/v5 v5.25.4
+	github.com/IBM/go-sdk-core/v5 v5.25.5
 	github.com/IBM/platform-services-go-sdk v0.103.6
 	github.com/container-storage-interface/spec v1.13.0
 	github.com/go-playground/assert/v2 v2.2.0
