@@ -2,17 +2,17 @@ apiVersion: kustomize.config.k8s.io/v1alpha1
 kind: Component
 images:
 - name: registry.k8s.io/sig-storage/csi-provisioner
-  newTag: v6.2.0
-  digest: sha256:6863095413dd767d7a9c14a842863194bdd287fa95582c8b1101a612e7cd3da0
+  newTag: v6.4.1
+  digest: sha256:46c6c0e1c90bdc17286a4771a631021962fb476be14da4bfb3eb5e9b42690991
 - name: registry.k8s.io/sig-storage/csi-attacher
-  newTag: v4.11.0
-  digest: sha256:46f46dfdb9b2baadb60d507b2088a64cf3e547de198a7dd6b85e10ebb70bab76
+  newTag: v4.13.1
+  digest: sha256:97b7a75adb2fe46a1a75c5bb7f52f3aee874bc041d39543fce00b6d8b6033855
 - name: registry.k8s.io/sig-storage/csi-resizer
-  newTag: v2.1.0
-  digest: sha256:434e643fbb16a52ce2c38869150f02e4894332fb856182487b81a4231293008b
+  newTag: v2.3.1
+  digest: sha256:308bd0b7a5c012fc42eb600fc1ccbd50f1b947f22f769757119914e0e5e6c071
 - name: registry.k8s.io/sig-storage/livenessprobe
-  newTag: v2.18.0
-  digest: sha256:83361094048fe4c598fe2cea519fd351291e3e06c284f7bd0b0b059035582f9a
+  newTag: v2.20.1
+  digest: sha256:f28684ba8730e827622de78f70570aa36a57255ab87f744ac639eab6f7596303
 - name: registry.k8s.io/sig-storage/csi-node-driver-registrar
-  newTag: v2.16.0
-  digest: sha256:56cfcbc18ca3abbcfb09250175962d464b9bdad59fe46076ffc887fc5bb2d215
+  newTag: v2.18.1
+  digest: sha256:c535ac85af2c9b6f8795321f755e2c56bc4405471e052b1b76a53bcae56ccda7
