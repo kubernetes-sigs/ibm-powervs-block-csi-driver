@@ -6,5 +6,5 @@ components:
 - ../../components/sidecars
 images:
 - name: registry.k8s.io/cloud-provider-ibm/ibm-powervs-block-csi-driver
-  newTag: v0.13.1
-  digest: sha256:b034c8407c1a36c628c7cdf13f7ac2776d10aff79c3a093658dafab07ed39031
+  newTag: v0.14.0
+  digest: sha256:e260671e0cf8b7e704b9d61f169452eafa41b1008e4819b5eb4dc7a682c3b188
